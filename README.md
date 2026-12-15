@@ -6,7 +6,7 @@
 <h3 align="center">Desenvolvedor Full Stack & Engenheiro de Software</h3>
 
 <p align="center">
-  Focado em construir aplicações eficientes, escaláveis e orientadas a dados. Aqui você encontrará projetos voltados para Desenvolvimento Web, APIs, Bancos de Dados e cibersegurança.
+  Focado em construir aplicações eficientes, escaláveis e orientadas a dados. Aqui você encontrará projetos voltados para Desenvolvimento Web, APIs, Sistemas Web, Bancos de Dados e cibersegurança.
 </p>
 
 ---
